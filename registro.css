@@ -1,0 +1,20 @@
+body{
+    background-image: url(Fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: center;
+    overflow: auto;
+}
+.logo{
+    height:30%;
+    width: 35%;
+}
+.letra{
+    font-size: 90%;
+}
+.caja{
+    margin-left: 10%;
+    margin-right: 10%;
+}

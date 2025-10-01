@@ -1,0 +1,18 @@
+body{
+    background-image: url(Fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logo{
+    height:80px;
+    width: 120px;
+}
+.imagenes{
+    height: 60px;
+    width: 60pz;
+    border-radius: 100%;
+}
+.letra{
+    font-size: 90%;
+}
